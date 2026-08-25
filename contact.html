@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact — Samson</title>
+<meta name="description" content="Get in touch with Samson for freelance web design and development work.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="wrap tabbar">
+    <span class="brand">samson/</span>
+    <a class="tab" href="index.html"><span class="dot"></span>home.html</a>
+    <a class="tab" href="about.html"><span class="dot"></span>about.html</a>
+    <a class="tab active" href="contact.html" aria-current="page"><span class="dot"></span>contact.html</a>
+    <span class="spacer"></span>
+  </div>
+</header>
+
+<main>
+  <div class="wrap page-head">
+    <p class="eyebrow">contact</p>
+    <h1>Let's talk about your project</h1>
+    <p>Tell me a bit about what you're building and I'll get back to you within a day or two.</p>
+  </div>
+
+  <section>
+    <div class="wrap contact-grid">
+      <form id="contact-form" novalidate>
+        <div class="field" id="name-field">
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" placeholder="Your name">
+          <span class="error-text">Enter your name.</span>
+        </div>
+
+        <div class="field" id="email-field">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="you@example.com">
+          <span class="error-text">Enter a valid email address.</span>
+        </div>
+
+        <div class="field" id="message-field">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" placeholder="What are you looking to build?"></textarea>
+          <span class="error-text">Enter a short message.</span>
+        </div>
+
+        <button type="submit" class="btn btn-primary">Send message</button>
+        <p class="form-status" id="form-status"></p>
+      </form>
+
+      <div class="contact-info">
+        <span class="tag">reach me directly</span>
+        <div class="contact-line">
+          <span class="label">Email</span>
+          <span class="value">hello@samson.dev</span>
+        </div>
+        <div class="contact-line">
+          <span class="label">Location</span>
+          <span class="value">Lagos, Nigeria</span>
+        </div>
+        <div class="contact-line">
+          <span class="label">Availability</span>
+          <span class="value">Open to new projects</span>
+        </div>
+        <div class="socials">
+          <a href="#">github</a>
+          <a href="#">linkedin</a>
+          <a href="#">twitter</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span class="mono">© 2026 Samson. Built with HTML, CSS &amp; JS.</span>
+    <div class="socials">
+      <a href="#">github</a>
+      <a href="#">linkedin</a>
+      <a href="#">twitter</a>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
